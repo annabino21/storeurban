@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  background: #0e0e0e;
+  font-family: sans-serif;
+  color: white;
+}
+
+.app {
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #00ffe1;
+  font-size: 3rem;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.filters button {
+  margin: 5px;
+  padding: 10px;
+  background: #222;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1b1b1b;
+  padding: 15px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card button {
+  margin-top: 10px;
+  padding: 10px;
+  background: #ff3c78;
+  border: none;
+  cursor: pointer;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: orange;
+  padding: 5px;
+}
+
+.cart {
+  background: #111;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+}
+
+.checkout {
+  background: #1a1a1a;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.success {
+  background: #0f0;
+  color: black;
+  padding: 20px;
+  margin-top: 20px;
+}

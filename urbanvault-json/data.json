@@ -1,0 +1,36 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Street Sneakers",
+      "price": 5999,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+      "category": "shoes",
+      "trending": true
+    },
+    {
+      "id": 2,
+      "name": "Oversized Hoodie",
+      "price": 2499,
+      "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b",
+      "category": "hoodie",
+      "trending": false
+    },
+    {
+      "id": 3,
+      "name": "Cargo Pants",
+      "price": 3299,
+      "image": "https://images.unsplash.com/photo-1514996937319-344454492b37",
+      "category": "pants",
+      "trending": true
+    },
+    {
+      "id": 4,
+      "name": "Graphic T-Shirt",
+      "price": 1299,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab",
+      "category": "tshirt",
+      "trending": false
+    }
+  ]
+}
